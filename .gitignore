@@ -1,22 +1,44 @@
+# Python bytecode and caches
 __pycache__/
-*.pyc
-*.pyo
-*.pyd
+*.py[cod]
+*$py.class
 .pytest_cache/
 .mypy_cache/
 .ruff_cache/
-.ipynb_checkpoints/
-tmp*/
-outputs/logs/
-outputs/test_runs/
-outputs/*.diff
-node_modules/
-venv/
+.coverage
+.coverage.*
+htmlcov/
+
+# Virtual environments
 .venv/
+venv/
 env/
-.env
-.env.*
+ENV/
+.python-version
+
+# Notebooks and local checkpoints
+.ipynb_checkpoints/
+
+# Streamlit and local app state
+.streamlit/secrets.toml
+streamlit_*.log
 *.log
 logs/
+
+# Generated artifacts
 outputs/
 tests/_tmp/
+tmp*/
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Environment files
+.env
+.env.*
+
+# JavaScript tooling
+node_modules/
