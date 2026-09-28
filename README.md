@@ -11,7 +11,7 @@
 [![LightGBM](https://img.shields.io/badge/LightGBM-Optional_Model-9ACD32?style=for-the-badge)](https://lightgbm.readthedocs.io/)
 [![SHAP](https://img.shields.io/badge/Explainability-SHAP-111111?style=for-the-badge)](https://shap.readthedocs.io/)
 [![Tests](https://img.shields.io/badge/Tests-26_Passing-0A7E3B?style=for-the-badge)](#-installation)
-[![GitHub Repo](https://img.shields.io/badge/GitHub-MelekCreed%2FAI--Driven--Therapeutic--Protein--Plant--Synthesis-181717?style=for-the-badge&logo=github)](https://github.com/MelekCreed/AI-Driven-Therapeutic-Protein-Plant-Synthesis)
+[![GitHub Repo](https://img.shields.io/badge/GitHub-MoallaMelek%2FAI--Driven--Therapeutic--Protein--Plant--Synthesis-181717?style=for-the-badge&logo=github)](https://github.com/MoallaMelek/AI-Driven-Therapeutic-Protein-Plant-Synthesis)
 
 </div>
 
@@ -205,7 +205,7 @@ AI-Driven-Therapeutic-Protein-Plant-Synthesis/
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/MelekCreed/AI-Driven-Therapeutic-Protein-Plant-Synthesis.git
+git clone https://github.com/MoallaMelek/AI-Driven-Therapeutic-Protein-Plant-Synthesis.git
 cd AI-Driven-Therapeutic-Protein-Plant-Synthesis
 ```
 
